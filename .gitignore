@@ -1,24 +1,61 @@
-# Python cache and compiled files
-__pycache__/
+# Python
+_pycache_/
 *.py[cod]
-*.pyo
-*.pyd
+*$py.class
 
 # Virtual environments
-*.env
-*.venv
+.env
+.venv
 env/
 venv/
+ENV/
 
-# Jupyter notebook checkpoints
+# Jupyter Notebook
 .ipynb_checkpoints
 
-# Streamlit cache
-.streamlit/
+# VSCode and IDEs
+.vscode/
+.idea/
+
+# Data and model artifacts
+data/
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.pkl
+*.joblib
+*.h5
+*.npy
+*.npz
+
+# Logs and checkpoints
+logs/
+checkpoints/
+*.log
+*.ckpt
+
+# Outputs
+outputs/
+results/
+runs/
+*.out
+
+# Models
+models/
+*.pt
+*.onnx
 
 # OS files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
+# Environment and dependencies
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Temporary files
+tmp/
+temp/
